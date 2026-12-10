@@ -110,11 +110,11 @@ Giờ tính từ lúc bắt đầu buổi; theo tài liệu CS9 là 09:00–13:0
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai, "1 việc" là gì -->
-- Nguồn số liệu: <!-- Điền: "Dự án của nhóm" hoặc "Đề bài 1 · SổSạch" / "Đề bài 2 · ChấmNhanh" / "Đề bài 3 · ShopViết" -->
+- Họ và tên: Nguyễn Hoàng Trung
+- Mã học viên: 2A202603826
+- Lớp: K5 - Track 1
+- Sản phẩm AI: MediTriage AI — trợ lý AI kiểm tra triệu chứng và phân luồng tiền khám ngoại trú cho phòng khám đa khoa tư nhân; "1 việc" là 1 lượt tiếp nhận triệu chứng (6–8 lượt hỏi đáp), chạy lớp luật cờ đỏ cấp cứu và trả phiếu tóm tắt phân luồng kèm khung giờ đặt lịch chuyên khoa.
+- Nguồn số liệu: Dự án của nhóm (kế thừa từ [Lab 23 · Lộ trình sản phẩm AI](https://github.com/trungtk03/K5-Track1-Day23-2A202603826-NguyenHoangTrung-AI-Product-Roadmap) và [Lab 22 · Rủi ro & An toàn AI ngành Y tế](https://github.com/trungtk03/K5-Track1-Day22-2A202603826-NguyenHoangTrung-AI-Ethics-Safety-Responsible-AI-Law))
 
 | Phần | Ở đâu |
 |---|---|
